@@ -1,0 +1,4 @@
+{
+  "demo": { "username": "demo", "password": "demo123", "premium": false },
+  "pro":  { "username": "pro",  "password": "pro123",  "premium": true }
+}
